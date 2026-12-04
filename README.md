@@ -25,8 +25,19 @@
 
 ## Set 2 Activities
 
-- N4 - Basic HTTP Server
-- N5 - REST-style API
-- N6 - Middleware and API Testing
+| Activity | Description | Folder | Run Command |
+|---|---|---|---|
+| N4 - Basic HTTP Server | Creates a basic HTTP server with different routes and status codes. | [N4](set2/n4-server/) | `node set2/n4-server/server.js` |
+| N5 - HTTP Methods and REST API | Creates a REST API using GET, POST, PUT, and DELETE methods to manage student records. | [N5](set2/n5-api/) | `node set2/n5-api/index.js` |
+| N6 - Middleware and API Testing | Uses custom middleware to log requests and automatically set the JSON response header. | [N6](set2/n6-middleware/) | `node set2/n6-middleware/index.js` |
 
-*Set 2 details, run commands, and screenshots will be added after completing the activities.*
+## Set 2 Screenshots
+
+### N4 - Basic HTTP Server
+![N4 Screenshots](set2/n4-server/screenshots/N4_Home_Page.png)
+
+### N5 - HTTP Methods and REST API
+![N5 Screenshots](set2/n5-api/screenshots/N5_GET_All_Students.png)
+
+### N6 - Middleware and API Testing
+![N6 Screenshots](set2/n6-middleware/screenshots/N6_GET_All_Students.png)

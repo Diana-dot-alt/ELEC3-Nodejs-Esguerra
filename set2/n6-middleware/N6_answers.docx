@@ -1,0 +1,18 @@
+# N6 - Middleware and API Testing
+
+**Name:** Diana C. Esguerra  
+**Section:** IV - BSIT - B
+
+## Explanation of Middleware and Request-Response Cycle
+
+Middleware is a function that runs before the server processes a request. 
+In this activity, I created two middleware functions. The first is the Logger Middleware, 
+which displays the request method, URL, date, and time in the terminal. 
+The second is the JSON Content-Type Middleware, which sets the response type to JSON.
+
+When a client sends a request, the Logger Middleware records the request details first. 
+Next, the JSON Content-Type Middleware sets the response header. 
+After that, the server processes the request based on the requested API endpoint. 
+It can get, add, update, or delete student information. 
+Finally, the server sends a response back to the client. 
+Middleware helps make the code cleaner and easier to manage.
